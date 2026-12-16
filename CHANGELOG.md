@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.0] - 2026-12-16
+
+### Changed
+- Popup chips for GeoJSON and WFS sources show one chip per value. A field with "Tennis, Jeu de boules" used to become one chip; it now gives two, in the popup and in the list. Values are split on commas, the same separator the filters use, and a list (array) gives one chip per item. Empty values leave no chip.
+- Bundled map components updated to 0.9.0, which adds chips in the infowindow and wraps long chips inside their pill.
+
+### Fixed
+- Long chips no longer run over the edge of their pill; they wrap within the card.
+
 ## [1.7.0] - 2026-11-05
 
 ### Added

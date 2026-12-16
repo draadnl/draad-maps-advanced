@@ -600,7 +600,7 @@ function draad_maps_render_feature_popup_fields( array $ds = [] ) {
 	<tr>
 		<th><label><?php esc_html_e( 'Popup — chips', 'draad-maps' ); ?></label></th>
 		<td><?php draad_maps_render_feature_field_select( 'draad-ds-popup-chips', $ds['popup_chips'] ?? [], $available, true ); ?>
-			<p class="description"><?php esc_html_e( 'Each selected field is shown as a tag/chip.', 'draad-maps' ); ?></p></td>
+			<p class="description"><?php esc_html_e( 'Each value of the selected fields is shown as a tag/chip. Values separated by commas, or a list, become separate chips.', 'draad-maps' ); ?></p></td>
 	</tr>
 	<tr>
 		<th><label><?php esc_html_e( 'Popup — link field', 'draad-maps' ); ?></label></th>
