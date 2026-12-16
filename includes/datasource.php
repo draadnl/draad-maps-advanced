@@ -805,8 +805,11 @@ function draad_maps_feature_popup_body( array $config ): string {
 
 	if ( ! empty( $chips ) ) {
 		$out .= '<div class="chips">';
+		// data-chips: the map components copy each placeholder once per
+		// comma-separated value (or array item), so "Tennis, Padel" gives
+		// two chips, and drop it when the value is empty.
 		foreach ( $chips as $key ) {
-			$out .= '<span data-field="' . $bind( $key ) . '"></span>';
+			$out .= '<span data-chips="' . $bind( $key ) . '"></span>';
 		}
 		$out .= '</div>';
 	}
